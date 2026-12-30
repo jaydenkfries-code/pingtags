@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "pingtags",
+  "version": "1.0.0",
+  "name": "Ping Tags",
+  "environment": "client",
+  "entrypoints": { "client": ["pingtags.PingTags"] },
+  "mixins": ["pingtags.mixins.json"],
+  "depends": { "fabricloader": ">=0.19.3", "minecraft": "26.2", "java": ">=25", "fabric-api": "*" }
+}
